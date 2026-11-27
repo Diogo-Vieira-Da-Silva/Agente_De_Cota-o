@@ -14,9 +14,8 @@ This project brings together didactic examples of API consumption, JSON conversi
 
 Install the dependencies in PowerShell:
 
-```powershell.python -m pip install requests "pydantic>=2,<3"
+powershell.python -m pip install requests "pydantic>=2,<3"
 
-```
 
 If the `python` command is not available, try `py` instead.
 
@@ -109,9 +108,9 @@ unica.
 
 Instale as dependencias no PowerShell:
 
-```powershell
+
 python -m pip install requests "pydantic>=2,<3"
-```
+
 
 Se o comando `python` nao estiver disponivel, tente `py` no lugar dele.
 
