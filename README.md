@@ -314,9 +314,9 @@ Este proyecto reúne ejemplos didácticos de consumo de API, conversión a JSON 
 
 Instala las dependencias en PowerShell:
 
-```powershell.python -m pip install requests "pydantic>=2,<3"
+powershell.python -m pip install requests "pydantic>=2,<3"
 
-```
+
 
 Si el comando `python` no está disponible, prueba con `py`.
 
